@@ -4,5 +4,5 @@ opencv-python>=4.2.0.32
 tqdm>=4.23.0
 diffimg==0.2.3
 arabic-reshaper>=2.1.4
-python-bidi==0.4.2
+python-bidi>=0.4.2
 wikipedia>=1.4.0
