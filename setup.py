@@ -51,7 +51,7 @@ setup(
         "tqdm>=4.23.0",
         "wikipedia>=1.4.0",
         "arabic-reshaper>=2.1.4",
-        "python-bidi==0.4.2",
+        "python-bidi>=0.4.2",
     ],
     entry_points={
         "console_scripts": [
